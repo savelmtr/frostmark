@@ -12,7 +12,9 @@ keywords = ["gui", "iced", "markdown", "html", "renderer"]
 categories = ["gui"]
 
 [dependencies]
-iced = { git = "https://github.com/savelmtr/iced", branch = "kinetic-scroll" }
+iced = { git = "https://github.com/savelmtr/iced", branch = "kinetic-scroll", features = [
+  "advanced",
+] }
 # iced = { version = "0.14", default-features = false, features = ["advanced"] }
 html5ever = "0.36"
 markup5ever_rcdom = "0.36"
