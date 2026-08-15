@@ -12,7 +12,8 @@ keywords = ["gui", "iced", "markdown", "html", "renderer"]
 categories = ["gui"]
 
 [dependencies]
-iced = { version = "0.14", default-features = false, features = ["advanced"] }
+iced = { git = "https://github.com/savelmtr/iced", branch = "kinetic-scroll" }
+# iced = { version = "0.14", default-features = false, features = ["advanced"] }
 html5ever = "0.36"
 markup5ever_rcdom = "0.36"
 bitflags = "2"
@@ -25,7 +26,13 @@ tokio = "1"
 reqwest = { version = "0.13" }
 
 [features]
-default = ["markdown", "iced-wgpu", "iced-tiny-skia", "iced-tokio", "iced-windowing"]
+default = [
+  "markdown",
+  "iced-wgpu",
+  "iced-tiny-skia",
+  "iced-tokio",
+  "iced-windowing",
+]
 markdown = ["dep:comrak"]
 iced-wgpu = ["iced/wgpu"]
 iced-tiny-skia = ["iced/tiny-skia"]
